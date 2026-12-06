@@ -1,0 +1,1291 @@
+/*
+    Ornate Creations & Co. - Master Stylesheet
+    Studio X (thisisstudiox.com) Structural Layout & Palette
+    Strictly within Course Syllabus Modules 4 & 5 (No CSS variables, no transitions/transforms)
+
+    COLOR PALETTE (60-30-10 Distribution):
+    - Dominant Canvas (60%):      #F2F0E6 (Warm Architectural Cream)
+    - Structural Surface (30%):   #E7E4D8 (Warm Stone), #FFFFFF (Card Surface)
+    - Hairline Dividers:          #D0D0D0 (Muted Grey), #3A3A36 (Dark Band Divider)
+    - Primary Ink & Dark Band:    #1D1D1D (Deep Charcoal), #000000 (Pure Ink)
+    - Secondary Muted Text:       #555550 (Warm Slate)
+    - Focal Accent (10%):         #FF4101 (Vermilion Orange), #D93600 (Hover Vermilion)
+    - Soft Accent Tint:           #FFF5F1 (Warm Tint)
+    - Validation States:          #1B6B3A (Success Green), #B3261E (Error Red)
+*/
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+::selection {
+    background-color: #FF4101;
+    color: #FFFFFF;
+}
+
+body {
+    background-color: #F2F0E6;
+    color: #1D1D1D;
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1, h2, h3, h4 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    color: #1D1D1D;
+    font-weight: 600;
+    line-height: 1.08;
+}
+
+h1 {
+    font-size: 36px;
+}
+
+h2 {
+    font-size: 30px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+h4 {
+    font-size: 19px;
+}
+
+.lead-copy,
+.editorial-copy {
+    max-width: 58ch;
+    color: #3A3A36;
+}
+
+.editorial-intro::first-letter {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 44px;
+    font-weight: 700;
+    color: #FF4101;
+    float: left;
+    line-height: 0.85;
+    padding-right: 10px;
+    padding-top: 4px;
+}
+
+.container {
+    width: 92vw;
+    max-width: 1120px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Studio X Indented Header Pattern */
+.header-title {
+    margin-bottom: 28px;
+}
+
+.header-label {
+    display: block;
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    color: #FF4101;
+    margin-bottom: 10px;
+}
+
+.header-indent {
+    display: block;
+}
+
+/* Sticky 3-Zone Top Bar */
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #F2F0E6;
+    border-bottom: 1px solid #D0D0D0;
+    padding-top: 12px;
+    padding-bottom: 12px;
+}
+
+.site-header.scrolled {
+    background-color: #FFFFFF;
+    border-bottom: 1px solid #1D1D1D;
+    box-shadow: 0 4px 14px rgb(208, 208, 208);
+}
+
+.header-inner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.brand-mark {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #1D1D1D;
+    white-space: nowrap;
+}
+
+.brand-logo-img {
+    height: 44px;
+    width: auto;
+}
+
+.menu-toggle {
+    display: inline-block;
+    background-color: #1D1D1D;
+    color: #F2F0E6;
+    border: 1px solid #1D1D1D;
+    padding: 8px 16px;
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.menu-toggle:hover {
+    background-color: #FF4101;
+    border-color: #FF4101;
+    color: #FFFFFF;
+}
+
+.main-nav {
+    display: none;
+    width: 100%;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 14px;
+    border-top: 1px solid #D0D0D0;
+}
+
+.main-nav.open {
+    display: flex;
+}
+
+.nav-link {
+    font-size: 15px;
+    font-weight: 500;
+    color: #1D1D1D;
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    white-space: nowrap;
+}
+
+.nav-link:hover {
+    color: #FF4101;
+    border-bottom-color: #FF4101;
+}
+
+.nav-link.active {
+    color: #FF4101;
+    font-weight: 700;
+    border-bottom-color: #FF4101;
+}
+
+.header-cta {
+    display: none;
+}
+
+/* Action Buttons */
+.btn-primary {
+    display: inline-block;
+    background-color: #FF4101;
+    color: #FFFFFF;
+    border: 2px solid #FF4101;
+    padding: 12px 24px;
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.btn-primary:hover {
+    background-color: #D93600;
+    border-color: #D93600;
+    color: #FFFFFF;
+}
+
+.btn-primary:active {
+    background-color: #1D1D1D;
+    border-color: #1D1D1D;
+}
+
+.btn-secondary {
+    display: inline-block;
+    background-color: #F2F0E6;
+    color: #1D1D1D;
+    border: 2px solid #1D1D1D;
+    padding: 12px 24px;
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.btn-secondary:hover {
+    background-color: #1D1D1D;
+    color: #F2F0E6;
+}
+
+.btn-dark-cta {
+    display: inline-block;
+    background-color: #FF4101;
+    color: #FFFFFF;
+    border: 2px solid #FF4101;
+    padding: 14px 28px;
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+}
+
+.btn-dark-cta:hover {
+    background-color: #FFFFFF;
+    border-color: #FFFFFF;
+    color: #1D1D1D;
+}
+
+/* Section Alternating Bands (Studio X Light / Stone / Dark Rhythm) */
+.section-block {
+    padding-top: 64px;
+    padding-bottom: 64px;
+    border-bottom: 1px solid #D0D0D0;
+}
+
+.section-stone {
+    background-color: #E7E4D8;
+}
+
+.section-dark {
+    background-color: #1D1D1D;
+    color: #F2F0E6;
+    border-bottom: 1px solid #000000;
+}
+
+.section-dark h2,
+.section-dark h3,
+.section-dark h4,
+.section-dark p {
+    color: #F2F0E6;
+}
+
+.section-kicker {
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    color: #FF4101;
+    margin-bottom: 12px;
+}
+
+.section-header {
+    margin-bottom: 32px;
+}
+
+.section-header h2 + p {
+    margin-top: 12px;
+}
+
+/* Section 1: Studio X Full-Bleed Atmospheric Hero */
+.studio-hero {
+    background-color: #1D1D1D;
+    color: #F2F0E6;
+    padding-top: 28px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid #000000;
+}
+
+.studio-hero-frame {
+    position: relative;
+    border: 1px solid #3A3A36;
+    border-radius: 6px;
+    overflow: hidden;
+    background-color: #000000;
+}
+
+.studio-hero-img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+}
+
+.studio-hero-bar {
+    background-color: #1D1D1D;
+    border-top: 1px solid #3A3A36;
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.studio-hero-bar h1 {
+    color: #F2F0E6;
+    max-width: 24ch;
+}
+
+.studio-hero-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.studio-hero-meta p {
+    color: #D0D0D0;
+    max-width: 48ch;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+/* Subpage Standard Hero */
+.hero-section {
+    padding-top: 44px;
+    padding-bottom: 52px;
+    border-bottom: 1px solid #D0D0D0;
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    align-items: center;
+}
+
+.hero-text h1 {
+    margin-bottom: 18px;
+}
+
+.hero-text p {
+    margin-bottom: 24px;
+}
+
+.hero-media {
+    background-color: #E7E4D8;
+    border: 1px solid #D0D0D0;
+    border-radius: 6px;
+    padding: 8px;
+}
+
+.hero-media img {
+    width: 100%;
+    border-radius: 4px;
+}
+
+.media-caption {
+    font-size: 13px;
+    color: #555550;
+    padding-top: 10px;
+    padding-bottom: 4px;
+}
+
+/* Section 2: Studio X Intro Visual Split & KPI Strip */
+.intro-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    align-items: center;
+    margin-top: 24px;
+}
+
+.intro-visual {
+    background-color: #E7E4D8;
+    border: 1px solid #D0D0D0;
+    border-radius: 6px;
+    padding: 8px;
+}
+
+.intro-visual img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.kpi-strip {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 32px;
+}
+
+.kpi-item {
+    background-color: #FFFFFF;
+    border: 1px solid #D0D0D0;
+    border-radius: 6px;
+    padding: 18px;
+}
+
+.kpi-value {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #FF4101;
+    display: block;
+}
+
+.kpi-label {
+    font-size: 14px;
+    color: #555550;
+}
+
+/* Section 3: Studio X Dark Featured Projects Hover/Click List */
+.featured-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    align-items: start;
+}
+
+.featured-list {
+    list-style: none;
+    border-top: 1px solid #3A3A36;
+}
+
+.featured-row {
+    border-bottom: 1px solid #3A3A36;
+}
+
+.featured-trigger {
+    width: 100%;
+    background-color: #1D1D1D;
+    color: #F2F0E6;
+    border: none;
+    padding: 20px 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.featured-trigger:hover {
+    background-color: #2A2A27;
+}
+
+.featured-trigger.active {
+    background-color: #2A2A27;
+    border-left: 4px solid #FF4101;
+}
+
+.featured-title {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 28px;
+    font-weight: 600;
+    color: #F2F0E6;
+}
+
+.featured-trigger.active .featured-title {
+    color: #FF4101;
+}
+
+.featured-tag {
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    font-size: 13px;
+    color: #D0D0D0;
+    white-space: nowrap;
+}
+
+.featured-preview-box {
+    background-color: #2A2A27;
+    border: 1px solid #3A3A36;
+    border-radius: 6px;
+    padding: 16px;
+}
+
+.featured-preview-box img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 4px;
+    margin-bottom: 16px;
+}
+
+.featured-preview-meta {
+    font-size: 13px;
+    font-weight: 600;
+    color: #FF4101;
+    margin-bottom: 8px;
+}
+
+.featured-preview-box h3 {
+    color: #F2F0E6;
+    margin-bottom: 8px;
+}
+
+.featured-preview-box p {
+    color: #D0D0D0;
+    margin-bottom: 16px;
+}
+
+/* Section 4: Studio X Numbered Process Grid */
+.process-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.process-card {
+    background-color: #FFFFFF;
+    border: 1px solid #D0D0D0;
+    border-radius: 6px;
+    padding: 24px;
+}
+
+.process-card:hover {
+    border-color: #FF4101;
+    background-color: #FFF5F1;
+}
+
+.process-num {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 42px;
+    font-weight: 700;
+    color: #FF4101;
+    display: block;
+    line-height: 1;
+    margin-bottom: 12px;
+}
+
+.process-card h3 {
+    margin-bottom: 10px;
+}
+
+/* Section 5: Client Logo Wall / Roster */
+.client-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px;
+}
+
+.client-cell {
+    background-color: #FFFFFF;
+    border: 1px solid #D0D0D0;
+    border-radius: 4px;
+    padding: 16px;
+}
+
+.client-cell:nth-of-type(odd) {
+    background-color: #F2F0E6;
+}
+
+.client-name {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 21px;
+    font-weight: 700;
+    color: #1D1D1D;
+    display: block;
+}
+
+.client-sector {
+    font-size: 13px;
+    color: #555550;
+}
+
+/* Section 6: Studio X Split Testimonial Slider */
+.testimonial-split {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+    align-items: start;
+}
+
+.testimonial-roster {
+    list-style: none;
+    border-top: 1px solid #D0D0D0;
+}
+
+.testimonial-select {
+    width: 100%;
+    background-color: #F2F0E6;
+    border: none;
+    border-bottom: 1px solid #D0D0D0;
+    padding: 14px 12px;
+    text-align: left;
+    cursor: pointer;
+    display: block;
+}
+
+.testimonial-select:hover {
+    background-color: #FFF5F1;
+}
+
+.testimonial-select.active {
+    background-color: #FFFFFF;
+    border-left: 4px solid #FF4101;
+}
+
+.t-client-name {
+    display: block;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 21px;
+    font-weight: 700;
+    color: #1D1D1D;
+}
+
+.t-client-role {
+    display: block;
+    font-size: 13px;
+    color: #555550;
+}
+
+.testimonial-stage {
+    background-color: #FFFFFF;
+    border: 1px solid #D0D0D0;
+    border-radius: 8px;
+    padding: 28px;
+}
+
+.testimonial-rating {
+    font-size: 13px;
+    font-weight: 700;
+    color: #FF4101;
+    margin-bottom: 12px;
+}
+
+.testimonial-quote-lg {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 28px;
+    font-style: italic;
+    line-height: 1.35;
+    color: #1D1D1D;
+    margin-bottom: 20px;
+}
+
+.testimonial-author {
+    font-size: 15px;
+    font-weight: 600;
+    color: #555550;
+    margin-bottom: 20px;
+}
+
+/* Section 7: Dark Visual Gallery Slideshow */
+.slider-wrapper {
+    background-color: #2A2A27;
+    border: 1px solid #3A3A36;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.slider-stage {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.slider-image-frame {
+    background-color: #1D1D1D;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid #3A3A36;
+}
+
+.slider-image-frame img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.slider-meta {
+    font-size: 13px;
+    color: #FF4101;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.slider-info h3 {
+    color: #F2F0E6;
+    margin-bottom: 12px;
+}
+
+.slider-info p {
+    color: #D0D0D0;
+    margin-bottom: 20px;
+}
+
+.slider-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #3A3A36;
+}
+
+.slider-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.slider-btn {
+    background-color: #1D1D1D;
+    color: #F2F0E6;
+    border: 1px solid #D0D0D0;
+    padding: 10px 18px;
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.slider-btn:hover {
+    background-color: #FF4101;
+    border-color: #FF4101;
+    color: #FFFFFF;
+}
+
+.slider-indicators {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.slide-dot {
+    background-color: #1D1D1D;
+    color: #F2F0E6;
+    border: 1px solid #3A3A36;
+    padding: 8px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.slide-dot:hover {
+    border-color: #FF4101;
+    color: #FF4101;
+}
+
+.slide-dot.active {
+    background-color: #FF4101;
+    border-color: #FF4101;
+    color: #FFFFFF;
+}
+
+/* Shared Cards & Grids */
+.grid-three {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.grid-two {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 24px;
+}
+
+.editorial-card {
+    background-color: #FFFFFF;
+    border: 1px solid #D0D0D0;
+    border-radius: 8px;
+    padding: 24px;
+    box-shadow: 0 2px 10px rgb(231, 228, 216);
+}
+
+.editorial-card:hover {
+    background-color: #FFF5F1;
+    border-color: #FF4101;
+}
+
+.card-index {
+    font-size: 13px;
+    font-weight: 700;
+    color: #FF4101;
+    margin-bottom: 10px;
+}
+
+.editorial-card > h3 {
+    margin-bottom: 12px;
+}
+
+.editorial-card p {
+    margin-bottom: 16px;
+}
+
+.text-link {
+    font-size: 14px;
+    font-weight: 700;
+    color: #FF4101;
+    border-bottom: 1px solid #FF4101;
+    padding-bottom: 2px;
+}
+
+.text-link:hover {
+    color: #1D1D1D;
+    border-bottom-color: #1D1D1D;
+}
+
+.section-dark .text-link:hover {
+    color: #FFFFFF;
+    border-bottom-color: #FFFFFF;
+}
+
+.project-card {
+    background-color: #FFFFFF;
+    border: 1px solid #D0D0D0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgb(231, 228, 216);
+}
+
+.project-card:hover {
+    border-color: #FF4101;
+    background-color: #FFF5F1;
+}
+
+.project-card.hidden-card {
+    display: none;
+}
+
+.project-thumb {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    background-color: #E7E4D8;
+}
+
+.project-body {
+    padding: 20px;
+}
+
+.project-meta {
+    font-size: 13px;
+    color: #555550;
+    margin-bottom: 8px;
+}
+
+.project-body h3 {
+    margin-bottom: 10px;
+}
+
+.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+    margin-bottom: 24px;
+}
+
+.filter-btn {
+    background-color: #FFFFFF;
+    color: #1D1D1D;
+    border: 1px solid #D0D0D0;
+    padding: 10px 18px;
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.filter-btn:hover {
+    border-color: #FF4101;
+    color: #FF4101;
+}
+
+.filter-btn.active {
+    background-color: #1D1D1D;
+    border-color: #1D1D1D;
+    color: #F2F0E6;
+}
+
+.spotlight-banner {
+    background-color: #FFFFFF;
+    border: 1px solid #1D1D1D;
+    border-radius: 6px;
+    padding: 16px 20px;
+    margin-bottom: 24px;
+    font-size: 15px;
+}
+
+.testimonial-card {
+    background-color: #FFFFFF;
+    border: 1px solid #D0D0D0;
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.testimonial-quote {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 22px;
+    font-style: italic;
+    line-height: 1.4;
+    margin-bottom: 14px;
+}
+
+.founder-photo {
+    width: 200px;
+    height: 240px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 6px;
+    border: 1px solid #D0D0D0;
+    margin-bottom: 16px;
+}
+
+/* Lists & Structured Tables */
+.styled-list {
+    padding-left: 22px;
+    margin-top: 12px;
+}
+
+.styled-list li {
+    margin-bottom: 10px;
+}
+
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+    border: 1px solid #1D1D1D;
+}
+
+.data-table th,
+.data-table td {
+    border: 1px solid #D0D0D0;
+    padding: 14px 16px;
+    text-align: left;
+    vertical-align: top;
+}
+
+.data-table thead th {
+    background-color: #1D1D1D;
+    color: #F2F0E6;
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.data-table tbody tr:nth-of-type(even) {
+    background-color: #F2F0E6;
+}
+
+.data-table tfoot td {
+    background-color: #E7E4D8;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Contact Form (Module 3.13-3.16 Only) */
+.contact-form {
+    background-color: #FFFFFF;
+    border: 1px solid #D0D0D0;
+    border-radius: 8px;
+    padding: 24px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #1D1D1D;
+}
+
+.form-input {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #1D1D1D;
+    border-radius: 4px;
+    background-color: #F2F0E6;
+    color: #1D1D1D;
+    font-family: "Plus Jakarta Sans", Arial, sans-serif;
+    font-size: 15px;
+}
+
+.form-input-color {
+    width: 64px;
+    height: 42px;
+    padding: 4px;
+    border: 1px solid #1D1D1D;
+    border-radius: 4px;
+    background-color: #FFFFFF;
+    cursor: pointer;
+}
+
+.radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding-top: 6px;
+}
+
+.choice-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.form-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.form-status {
+    margin-top: 16px;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 12px 14px;
+    border-radius: 4px;
+    display: none;
+}
+
+.form-status.status-error {
+    display: block;
+    background-color: #FFF5F1;
+    border: 1px solid #B3261E;
+    color: #B3261E;
+}
+
+.form-status.status-success {
+    display: block;
+    background-color: #E7E4D8;
+    border: 1px solid #1B6B3A;
+    color: #1B6B3A;
+}
+
+/* Studio X Editorial Footer Visual Header + Links */
+.footer-cta-band {
+    background-color: #E7E4D8;
+    border-top: 1px solid #D0D0D0;
+    padding-top: 56px;
+    padding-bottom: 56px;
+}
+
+.footer-header-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 28px;
+    align-items: center;
+}
+
+.footer-visual-frame {
+    background-color: #FFFFFF;
+    border: 1px solid #D0D0D0;
+    border-radius: 6px;
+    padding: 8px;
+}
+
+.footer-visual-frame img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.site-footer {
+    background-color: #1D1D1D;
+    color: #F2F0E6;
+    padding-top: 48px;
+    padding-bottom: 32px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding-bottom: 32px;
+    border-bottom: 1px solid #3A3A36;
+}
+
+.site-footer h3,
+.site-footer h4 {
+    color: #F2F0E6;
+    margin-bottom: 12px;
+}
+
+.footer-logo-img {
+    height: 58px;
+    width: auto;
+    margin-bottom: 14px;
+}
+
+.footer-links {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a:hover {
+    color: #FF4101;
+}
+
+.footer-bottom {
+    padding-top: 20px;
+    font-size: 14px;
+    color: #D0D0D0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+/* Mobile-First Responsive Breakpoints (Module 5.3) */
+@media (min-width: 768px) {
+    h1 {
+        font-size: 46px;
+    }
+
+    h2 {
+        font-size: 36px;
+    }
+
+    .header-label {
+        display: inline-block;
+        width: 170px;
+        margin-bottom: 0;
+        vertical-align: top;
+        padding-top: 10px;
+    }
+
+    .header-indent {
+        display: inline-block;
+        max-width: 760px;
+        vertical-align: top;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .main-nav {
+        display: flex;
+        width: auto;
+        flex-direction: row;
+        align-items: center;
+        gap: 24px;
+        padding-top: 0;
+        border-top: none;
+    }
+
+    .header-cta {
+        display: inline-block;
+    }
+
+    .studio-hero-img {
+        height: 460px;
+    }
+
+    .studio-hero-bar {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-end;
+        padding: 32px 36px;
+    }
+
+    .hero-grid {
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 40px;
+    }
+
+    .intro-layout {
+        grid-template-columns: 0.95fr 1.05fr;
+        gap: 40px;
+    }
+
+    .kpi-strip {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+    .featured-layout {
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 40px;
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .testimonial-split {
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: 36px;
+    }
+
+    .slider-stage {
+        grid-template-columns: 1.2fr 0.8fr;
+        gap: 32px;
+    }
+
+    .slider-image-frame img {
+        height: 380px;
+    }
+
+    .grid-two {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-three {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .footer-header-layout {
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: 40px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1.4fr 1fr 1.2fr;
+    }
+}
+
+@media (min-width: 1024px) {
+    .process-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 360px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    .featured-title {
+        font-size: 22px;
+    }
+}

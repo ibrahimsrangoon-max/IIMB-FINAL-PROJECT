@@ -1,0 +1,83 @@
+====================================================================
+WEB DEVELOPMENT FINAL PROJECT — SINGLE PDF SUBMISSION PACK
+Save/Export as: <YourRollNo>_WD_FinalProject.pdf
+IMPORTANT: Keep ALL sections below (Summary Document + Live Link +
+GitHub Repository Link) inside ONE single PDF file before submitting.
+====================================================================
+
+PART 1: SUBMISSION LINKS (PLACE IN THE SAME PDF)
+------------------------------------------------
+Student Name:           [TO REPLACE: Your Full Name]
+Roll Number:            [TO REPLACE: Your Roll Number]
+Live Website Link:      [TO REPLACE: https://<your-github-username>.github.io/ornate-creations/]
+Source Code Repo Link:  [TO REPLACE: https://github.com/<your-github-username>/ornate-creations]
+
+
+PART 2: SUMMARY DOCUMENT
+------------------------
+
+A. Business Details
+- Business Name: Ornate Creations & Co. (Ornate Creations Private Limited)
+- Industry / Type: Turnkey Interior Solutions & Bespoke Furniture Manufacturing
+- Location: Chennai, Tamil Nadu, India (Door No. 50 / Old No. 179, Kutchery Road, Mylapore, Chennai - 600004)
+- Leadership / Founders: Mr. Yusuf & Mr. Shabbir
+- Years in Operation: Established in 2000 (25+ years of legacy, 300+ projects across 10+ cities in India)
+- Direct Contact Details: +91-9940530786 / +91-9952961786 | yusuf@ornatecreations.com / shabbir@ornatecreations.com
+- Owner Permission: [TO REPLACE: State confirmation of owner permission from Mr. Yusuf / Mr. Shabbir to build and showcase this website]
+- Brief About the Business:
+  Ornate Creations & Co. is a Chennai-based turnkey interior design, project execution, space planning, renovation, construction, and custom furniture firm. They deliver commercial interiors (IT campuses, corporate offices, banks, hospitals, beauty saloons), residential interiors (contemporary, classic, and Victorian styles), and bespoke handcrafted furniture built in-house.
+
+B. Website Goals & Target Audience
+- Website Goals:
+  1. Showcase Ornate Creations' commercial, residential, and Victorian woodcraft portfolio using authentic company images, founder profiles, and verified client testimonials.
+  2. Build credibility through verified corporate clientele (The Leela Palace Chennai, ABN Amro Bank, Polaris Software, Intellect Design Arena, Barista Coffee, Mehta Jewellery, Rane Holdings) and 2000-2025 milestones.
+  3. Generate consultation inquiries through prominent call-to-action buttons, direct phone/email links, a map link, and a validated contact form.
+- Target Audience:
+  Corporate workplace heads, banking and IT facility teams, hospitality and retail operators, healthcare institutions, and residential homeowners across Chennai and India.
+- Key Features Included:
+  * Five linked responsive pages: Home (index.html), About Us (about.html), Services (services.html), Projects (projects.html), and Contact (contact.html).
+  * Sticky 3-zone top navigation bar with official Ornate Creations logo and mobile Menu/Close toggle.
+  * Interactive dark Featured Projects preview selector, 7-client split testimonial slider, and 6-slide visual gallery slideshow.
+  * Filterable Projects portfolio (All, Commercial, Residential, Victorian & Craft) with hover/click preview banner.
+  * Structured HTML tables for 2000-2025 milestones and service scope matrix.
+  * Interactive Contact Form with JavaScript validation check.
+
+C. Design & Tool Decisions
+- Design Direction & Color Palette:
+  Inspired by Studio X (thisisstudiox.com) architectural editorial structure, adapted to a disciplined 60-30-10 color system:
+  * 60% Dominant Canvas: Warm Architectural Cream (#F2F0E6)
+  * 30% Structural Surfaces & Ink: Warm Stone (#E7E4D8), Hairline Grey (#D0D0D0), Deep Charcoal (#1D1D1D)
+  * 10% Focal Accent: Vermilion Orange (#FF4101) with #D93600 hover
+- Typography & Visual Hierarchy:
+  * Display Headings: Cormorant Garamond (serif) paired with Plus Jakarta Sans (body), with fallback font stacks (Georgia, serif / Arial, sans-serif).
+  * Hierarchy: Hero H1 (46px desktop), Section H2 (36px), Card H3 (24px), Body copy (16px, max-width 58ch for 40-60 characters per line).
+  * Branding: Uses Ornate Creations' official dark and white transparent logos from ornatecreations.com (no invented logo).
+- Tools & Technologies Chosen (Strictly Course Syllabus Modules 1-8):
+  * HTML5: Semantic layout (<header>, <nav>, <main>, <section>, <article>, <footer>), structured tables, and form inputs (<input> types text, email, number, color, radio, checkbox) without unapproved tags.
+  * CSS3 (Single External style.css): Mobile-first responsive design using Flexbox, CSS Grid, HEX/RGB colors, and @media queries (min-width: 768px / 1024px) without Bootstrap, CSS variables, or transitions.
+  * Vanilla JavaScript (Single External script.js): Pure DOM manipulation and event listeners (DOMContentLoaded, click, mouseover, scroll, setInterval, setTimeout, modular arithmetic %) without e.preventDefault(), fetch, or external libraries.
+  * GitHub Pages: Chosen for free, reliable public static hosting directly from the GitHub repository's main branch.
+
+
+PART 3: STEP-BY-STEP GITHUB PAGES + SINGLE PDF SUBMISSION GUIDE
+-----------------------------------------------------------------
+1. Create a public GitHub repository named "ornate-creations" on github.com.
+2. Upload index.html, about.html, services.html, projects.html, contact.html, style.css, script.js, README.txt, and the images/ folder to the main branch (do NOT upload node_modules or this text document as part of the website).
+3. Go to Repository Settings -> Pages -> Source: "Deploy from a branch" -> Branch: "main" -> Folder: "/ (root)" -> Save.
+4. Wait 1-2 minutes, open your live GitHub Pages URL, and verify every page, image, slider, filter, mobile menu, and contact form check works publicly.
+5. Copy Parts 1 & 2 above into Google Docs or Microsoft Word, replace the [TO REPLACE] placeholders with your real Roll Number, owner permission note, clickable Live Website Link, and clickable GitHub Repository Link.
+6. Export/Download as ONE single PDF file (e.g., RollNo_WD_FinalProject.pdf). Verify both links are clickable in the PDF before submitting—since you can submit only once!
+
+
+PART 4: SYLLABUS MODULE MAPPING & VIVA Q&A (FOR YOUR REFERENCE)
+---------------------------------------------------------------
+- Module 2 (Strategy/Design): 60-30-10 color palette, 46px/36px/24px/16px hierarchy, 40-60ch measure, action-oriented CTAs.
+- Module 3 (HTML5): 5 multi-page files using relative paths, sequential h1-h4, semantic landmarks, <table> with colspan/rowspan, <form> with <input> types and <button type="button/submit">.
+- Module 4 & 5 (CSS3): One external style.css, element/class/id/descendant/child/sibling/pseudo selectors, position: sticky, Flexbox, CSS Grid, mobile-first @media queries.
+- Module 6 & 7 (JavaScript): let/const, arrays of objects, loops, string methods (.trim, .indexOf, .includes, .toUpperCase), parseInt, DOMContentLoaded, classList, textContent, getAttribute/setAttribute, setInterval, modular arithmetic (%).
+
+Viva Quick Answers:
+- Why external style.css? Shared styling across all 5 pages with clean separation of structure and presentation (Module 4.2).
+- How does the slider wrap cleanly? Modular arithmetic ((targetIndex % total) + total) % total (Module 7.5).
+- How does form validation work without e.preventDefault()? Clicking "Check Inquiry" (type="button") runs JS validation and updates #form-status via textContent before submitting.
+- How is mobile responsiveness handled? Mobile-first CSS Grid/Flexbox starting at 1 column on 360px and expanding via @media (min-width: 768px) and (min-width: 1024px) with a JS Menu/Close toggle.

@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Ornate Creations &amp; Co.</title>
+    <meta name="description" content="Contact Ornate Creations & Co. in Chennai for turnkey interior solutions, commercial spaces, residential interiors, and custom furniture.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sticky 3-Zone Header -->
+    <header id="site-header" class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand-mark">
+                <img src="images/ornate-logo.png" alt="Ornate Creations and Co. Logo" class="brand-logo-img">
+            </a>
+            <button type="button" id="menu-toggle" class="menu-toggle">Menu</button>
+            <nav id="main-nav" class="main-nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="projects.html" class="nav-link">Projects</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+            <a href="contact.html" class="btn-primary header-cta">Book Consultation</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section 1: Direct Contact Details & Inquiry Form -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-kicker">Reach Out</p>
+                    <h1>Start Your Project with Ornate Creations &amp; Co.</h1>
+                    <p class="lead-copy editorial-intro">
+                        Ready to transform your space? Connect directly with Mr. Yusuf or Mr. Shabbir in Chennai, or validate and submit your project brief below.
+                    </p>
+                </div>
+
+                <div class="grid-two">
+                    <!-- Direct Studio Information -->
+                    <div>
+                        <article class="editorial-card">
+                            <p class="card-index">Visit Us · Chennai</p>
+                            <h2>Ornate Creations &amp; Co.</h2>
+                            <p>
+                                <strong>Location:</strong> Chennai, Tamil Nadu, India
+                            </p>
+                            <p>
+                                <strong>Phones:</strong><br>
+                                <a href="tel:+919940530786" class="text-link">+91-9940530786</a><br>
+                                <a href="tel:+919952961786" class="text-link">+91-9952961786</a>
+                            </p>
+                            <p>
+                                <strong>Emails:</strong><br>
+                                <a href="mailto:yusuf@ornatecreations.com" class="text-link">yusuf@ornatecreations.com</a><br>
+                                <a href="mailto:shabbir@ornatecreations.com" class="text-link">shabbir@ornatecreations.com</a>
+                            </p>
+                            <p>
+                                <strong>Opening Hours:</strong> [TO REPLACE: Studio Consultation Hours]
+                            </p>
+                            <div class="hero-actions">
+                                <a href="tel:+919940530786" class="btn-primary">Call +91-9940530786</a>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Ornate+Creation+%26+Co+Chennai" class="btn-secondary">Open Google Maps</a>
+                            </div>
+                        </article>
+
+                        <br>
+
+                        <div class="hero-media">
+                            <img src="images/hero-2.jpg" alt="Ornate Creations executive workspace and bespoke interior showcase">
+                            <p class="media-caption">Serving clients across Chennai and 10+ cities throughout India.</p>
+                        </div>
+                    </div>
+
+                    <!-- Syllabus-Strict Inquiry Form (Module 3.13-3.16: input tags only) -->
+                    <div>
+                        <form id="contact-form" class="contact-form" action="mailto:yusuf@ornatecreations.com" method="GET">
+                            <h2>Get a Quote</h2>
+                            <p class="editorial-copy">
+                                Complete the details below and click &ldquo;Check Inquiry&rdquo; to validate before sending.
+                            </p>
+                            <br>
+
+                            <div class="form-group">
+                                <label class="form-label" for="full-name">Name</label>
+                                <input class="form-input" type="text" id="full-name" name="fullName" required minlength="2" maxlength="60">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="email">Email</label>
+                                <input class="form-input" type="email" id="email" name="email" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="phone">Phone</label>
+                                <input class="form-input" type="text" id="phone" name="phone" required minlength="10" maxlength="15">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="area-sqft">Approximate Site Area (sq. ft.)</label>
+                                <input class="form-input" type="number" id="area-sqft" name="areaSqFt" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="finish-color">Preferred Accent / Finish Swatch</label>
+                                <input class="form-input-color" type="color" id="finish-color" name="finishColor" value="#FF4101">
+                            </div>
+
+                            <div class="form-group">
+                                <span class="form-label">Project Category</span>
+                                <div class="radio-group">
+                                    <label class="choice-label">
+                                        <input type="radio" name="sector" value="Commercial Interiors" checked>
+                                        <span>Commercial Interiors</span>
+                                    </label>
+                                    <label class="choice-label">
+                                        <input type="radio" name="sector" value="Residential Interiors">
+                                        <span>Residential Interiors</span>
+                                    </label>
+                                    <label class="choice-label">
+                                        <input type="radio" name="sector" value="Custom / Victorian Furniture">
+                                        <span>Custom / Victorian Furniture</span>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label class="form-label" for="project-brief">Project Brief (10 to 250 characters)</label>
+                                <input class="form-input" type="text" id="project-brief" name="projectBrief" required minlength="10" maxlength="250">
+                            </div>
+
+                            <div class="form-group">
+                                <label class="choice-label">
+                                    <input type="checkbox" id="consent-check" name="consent" required>
+                                    <span>I confirm Ornate Creations &amp; Co. may contact me regarding this project inquiry.</span>
+                                </label>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="button" id="check-form-btn" class="btn-secondary">Check Inquiry</button>
+                                <button type="submit" class="btn-primary">Send Inquiry</button>
+                            </div>
+
+                            <p id="form-status" class="form-status"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <img src="images/ornate-logo-white.png" alt="Ornate Creations and Co. Logo" class="footer-logo-img">
+                    <p>Over 25 years of delivering high-quality turnkey interior solutions and bespoke furniture from Chennai, across India. The passion for creation drives every project.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Get in Touch</h4>
+                    <p>Ornate Creations &amp; Co., Chennai, Tamil Nadu, India</p>
+                    <p>Phone: +91-9940530786 · +91-9952961786</p>
+                    <p>Email: shabbir@ornatecreations.com · yusuf@ornatecreations.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Ornate Creations &amp; Co. All rights reserved.</span>
+                <span>Chennai, Tamil Nadu, India</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

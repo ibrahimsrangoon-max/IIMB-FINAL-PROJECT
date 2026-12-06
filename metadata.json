@@ -1,0 +1,6 @@
+{
+  "name": "Ornate Creations",
+  "description": "Turnkey interior design, corporate fit-outs, and bespoke furniture craftsmanship in Chennai.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

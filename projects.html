@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Ornate Creations &amp; Co.</title>
+    <meta name="description" content="Browse commercial interiors, residential builds, and Victorian-era custom furniture works by Ornate Creations & Co.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Sticky 3-Zone Header -->
+    <header id="site-header" class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="brand-mark">
+                <img src="images/ornate-logo.png" alt="Ornate Creations and Co. Logo" class="brand-logo-img">
+            </a>
+            <button type="button" id="menu-toggle" class="menu-toggle">Menu</button>
+            <nav id="main-nav" class="main-nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="projects.html" class="nav-link active">Projects</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <a href="contact.html" class="btn-primary header-cta">Book Consultation</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section 1: Filterable Portfolio Archive (Module 7 JS) -->
+        <section class="hero-section">
+            <div class="container">
+                <div class="section-header">
+                    <p class="section-kicker">Portfolio &amp; Specialities</p>
+                    <h1>Commercial, Residential &amp; Victorian Craftsmanship</h1>
+                    <p class="lead-copy editorial-intro">
+                        Explore verified project categories directly from the Ornate Creations &amp; Co. archive across IT campuses, banking, hospitality, healthcare, and bespoke homes.
+                    </p>
+                </div>
+
+                <!-- Interactive Filter Controls -->
+                <h2>Project Categories</h2>
+                <div class="filter-bar">
+                    <button type="button" class="filter-btn active" data-filter="all">All Projects</button>
+                    <button type="button" class="filter-btn" data-filter="commercial">Commercial</button>
+                    <button type="button" class="filter-btn" data-filter="residential">Residential</button>
+                    <button type="button" class="filter-btn" data-filter="victorian">Victorian &amp; Craft</button>
+                </div>
+
+                <p id="project-spotlight" class="spotlight-banner">
+                    Active Preview: Hover or select any project below to inspect scope details.
+                </p>
+
+                <!-- 9-Card Authentic Ornate Creations Gallery Grid -->
+                <div id="projects-grid" class="grid-three">
+                    <article class="project-card" data-category="commercial" data-summary="IT / Corporate Office — Turnkey executive workspaces, acoustic partitions, and boardrooms.">
+                        <img class="project-thumb" src="images/project-office.jpg" alt="Ornate Creations IT and Corporate Office interior project">
+                        <div class="project-body">
+                            <p class="project-meta">Commercial · IT / Corporate</p>
+                            <h3>IT &amp; Corporate Offices</h3>
+                            <p>High-performance office environments delivered for Polaris Software, Intellect Design Arena, and Dun &amp; Bradstreet.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="commercial" data-summary="Banking Interiors — Disciplined branch fit-outs and corporate banking suites for ABN Amro.">
+                        <img class="project-thumb" src="images/project-bank.jpg" alt="Ornate Creations Bank interior fit-out project">
+                        <div class="project-body">
+                            <p class="project-meta">Commercial · Banking</p>
+                            <h3>Banking &amp; Financial Suites</h3>
+                            <p>Precision teller halls, executive meeting suites, and secure cabinetry executed for ABN Amro Bank and Belicia Tower.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="commercial" data-summary="Beauty Saloon — Custom vanity stations, architectural lighting, and refined hospitality seating.">
+                        <img class="project-thumb" src="images/project-salon.jpg" alt="Ornate Creations Beauty Saloon commercial interior">
+                        <div class="project-body">
+                            <p class="project-meta">Commercial · Beauty &amp; Wellness</p>
+                            <h3>Beauty Saloon Interiors</h3>
+                            <p>Bespoke salon stations, mirror millwork, and warm customer lounges including Kanya Beauty Parlour.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="commercial" data-summary="Hospital Interiors — Clean, functional healthcare fit-outs engineered for patient comfort.">
+                        <img class="project-thumb" src="images/project-hospital.jpg" alt="Ornate Creations Hospital interior execution">
+                        <div class="project-body">
+                            <p class="project-meta">Commercial · Healthcare</p>
+                            <h3>Hospital &amp; Clinical Fit-Outs</h3>
+                            <p>Durable medical reception counters, diagnostic suites, and clinical interiors such as Voluntary Health Services.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="residential" data-summary="Contemporary Residences — Clean modern geometry paired with tailored custom furniture.">
+                        <img class="project-thumb" src="images/project-contemporary.jpg" alt="Ornate Creations Contemporary residential interior">
+                        <div class="project-body">
+                            <p class="project-meta">Residential · Contemporary</p>
+                            <h3>Contemporary Living Spaces</h3>
+                            <p>Streamlined modern living rooms, dining halls, and custom storage built for urban families across Chennai.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="residential" data-summary="Classic Style Residences — Warm wood panelling, timeless molding, and tailored upholstery.">
+                        <img class="project-thumb" src="images/project-classic.jpg" alt="Ornate Creations Classic Style residential interior">
+                        <div class="project-body">
+                            <p class="project-meta">Residential · Classic Style</p>
+                            <h3>Classic Residential Interiors</h3>
+                            <p>Balanced traditional proportions, custom panelling, and rich natural wood tones crafted for lasting elegance.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="victorian" data-summary="Victorian Style — Exquisite, customized handcrafted period furniture and carved decor.">
+                        <img class="project-thumb" src="images/project-victorian.jpg" alt="Ornate Creations Victorian Style handcrafted furniture interior">
+                        <div class="project-body">
+                            <p class="project-meta">Specialities · Victorian Style</p>
+                            <h3>Victorian-Era Décor</h3>
+                            <p>Handcrafted period furniture and ornate wooden detailing capturing the charm and sophistication of a bygone era.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="victorian" data-summary="Bespoke Specialities — Handcrafted wood joinery built from any client reference or concept.">
+                        <img class="project-thumb" src="images/specialities-cover.jpg" alt="Ornate Creations bespoke artisan furniture craftsmanship">
+                        <div class="project-body">
+                            <p class="project-meta">Specialities · Custom Woodcraft</p>
+                            <h3>Limitless Custom Concepts</h3>
+                            <p>We develop and deliver bespoke furniture from any designs, drawings, or reference images provided by the client.</p>
+                        </div>
+                    </article>
+
+                    <article class="project-card" data-category="commercial" data-summary="Hospitality &amp; Executive Spaces — Signature fit-outs for The Leela Palace Chennai and Barista.">
+                        <img class="project-thumb" src="images/hero-3.jpg" alt="Ornate Creations hospitality and commercial interior showcase">
+                        <div class="project-body">
+                            <p class="project-meta">Commercial · Hospitality</p>
+                            <h3>Hospitality &amp; Executive Suites</h3>
+                            <p>Turnkey execution for landmark hospitality and dining venues including The Leela Palace Chennai and Barista Coffee.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Additional Verified Client Endorsements -->
+        <section class="section-block section-stone">
+            <div class="container">
+                <h2 class="header-title">
+                    <span class="header-label">(Endorsements)</span>
+                    <span class="header-indent">Verified feedback from project stakeholders across India.</span>
+                </h2>
+
+                <div class="grid-three">
+                    <article class="testimonial-card">
+                        <p class="testimonial-rating">5 / 5 Client Rating</p>
+                        <p class="testimonial-quote">
+                            &ldquo;We wish to congratulate you and your team on the successful completion of our Office project. This project has indeed become a showcase for our business. Do keep up the good work.&rdquo;
+                        </p>
+                        <p class="testimonial-author">V. Ashok Ram Kumar — Director, Asian Handlooms</p>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <p class="testimonial-rating">5 / 5 Client Rating</p>
+                        <p class="testimonial-quote">
+                            &ldquo;The interiors done by you has given the place a good look and is appreciated by us and many visitors. Thank you for the interior work that you have undertaken for our Corporate office premises.&rdquo;
+                        </p>
+                        <p class="testimonial-author">N. Nandakumar — CEO, Gramar IT Solutions</p>
+                    </article>
+
+                    <article class="testimonial-card">
+                        <p class="testimonial-rating">5 / 5 Client Rating</p>
+                        <p class="testimonial-quote">
+                            &ldquo;We are very pleased with their workmanship and appreciate their commitment for quality and timely completion. It has been a pleasure dealing with the entire team of Ornate.&rdquo;
+                        </p>
+                        <p class="testimonial-author">Mr. Kalaimani — Partner, Classics Handlooms</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Studio X Footer Visual CTA Band -->
+        <section class="footer-cta-band">
+            <div class="container">
+                <div class="footer-header-layout">
+                    <div class="footer-visual-frame">
+                        <img src="images/hero-4.jpg" alt="Ornate Creations architectural interior showcase">
+                    </div>
+                    <div>
+                        <p class="section-kicker">Start Your Project</p>
+                        <h2>Planning a commercial or bespoke residential space?</h2>
+                        <br>
+                        <p class="lead-copy">
+                            Connect directly with our Chennai studio to explore layouts, custom joinery, and turnkey timelines.
+                        </p>
+                        <br>
+                        <a href="contact.html" class="btn-primary">Book Consultation</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <img src="images/ornate-logo-white.png" alt="Ornate Creations and Co. Logo" class="footer-logo-img">
+                    <p>Over 25 years of delivering high-quality turnkey interior solutions and bespoke furniture from Chennai, across India. The passion for creation drives every project.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Get in Touch</h4>
+                    <p>Ornate Creations &amp; Co., Chennai, Tamil Nadu, India</p>
+                    <p>Phone: +91-9940530786 · +91-9952961786</p>
+                    <p>Email: shabbir@ornatecreations.com · yusuf@ornatecreations.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>&copy; 2026 Ornate Creations &amp; Co. All rights reserved.</span>
+                <span>Chennai, Tamil Nadu, India</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
