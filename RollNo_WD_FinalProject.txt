@@ -62,7 +62,7 @@ C. Design & Tool Decisions
 PART 3: STEP-BY-STEP GITHUB PAGES + SINGLE PDF SUBMISSION GUIDE
 -----------------------------------------------------------------
 1. Create a public GitHub repository named "ornate-creations" on github.com.
-2. Upload index.html, about.html, services.html, projects.html, contact.html, style.css, script.js, README.txt, and the images/ folder to the main branch (do NOT upload node_modules or this text document as part of the website).
+2. Upload index.html, pages/, css/, js/, assets/, and README.txt to the main branch (do NOT upload server.js, build.js, package.json, or this text document as part of the website).
 3. Go to Repository Settings -> Pages -> Source: "Deploy from a branch" -> Branch: "main" -> Folder: "/ (root)" -> Save.
 4. Wait 1-2 minutes, open your live GitHub Pages URL, and verify every page, image, slider, filter, mobile menu, and contact form check works publicly.
 5. Copy Parts 1 & 2 above into Google Docs or Microsoft Word, replace the [TO REPLACE] placeholders with your real Roll Number, owner permission note, clickable Live Website Link, and clickable GitHub Repository Link.

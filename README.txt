@@ -1,19 +1,23 @@
-Ornate Creations & Co. - Final Web Development Project
-====================================================================
+Ornate Creations & Co. - Pure HTML, CSS & Vanilla JavaScript Website
+=======================================================================
 
 Folder Structure (Ready for GitHub Pages):
 -----------------------------------------
 /
-├── index.html          (Homepage - Hero, KPIs, JS Slider, Divisions, Client Roster, Testimonials)
-├── about.html          (About Us - Story, Founder Portraits, Vision/Mission/Values, 2000-2025 Table)
-├── services.html       (Services - 7 Official Services, Specialities, Scope Table)
-├── projects.html       (Projects - Interactive Filter, Spotlight, 9 Real Project Categories, Testimonials)
-├── contact.html        (Contact - Phones, Emails, Map Link, Validated Inquiry Form)
-├── style.css           (Single external CSS3 stylesheet - Studio X palette & responsive grid)
-├── script.js           (Single vanilla JS file - Menu toggle, Slider, Filter, Form check, Scroll)
-├── images/             (Authentic logos, founder portraits, and project photos from ornatecreations.com)
+├── index.html                 (Homepage - Mandatory root entry point)
+├── pages/
+│   ├── about.html             (About Us - Founders, Vision/Mission/Values, 2000-2025 Table)
+│   ├── services.html          (Services - 7 Official Services & Scope Matrix)
+│   ├── projects.html          (Projects - Interactive Filter, 9 Categories, Testimonials)
+│   └── contact.html           (Contact - Phones, Emails, Map Link, Validated Inquiry Form)
+├── css/
+│   └── style.css              (Master external CSS3 stylesheet)
+├── js/
+│   └── script.js              (Master vanilla JavaScript file)
+├── assets/
+│   └── images/                (All authentic Ornate Creations logos, founder portraits, and project photos)
 └── README.txt
 
-Notes for Contact Form Endpoint:
-- By default, contact.html uses action="mailto:yusuf@ornatecreations.com".
-- To receive web submissions without opening an email client, replace action="..." with your free Formspree or Google Forms action URL.
+Notes for GitHub Pages Deployment:
+- Upload index.html, pages/, css/, js/, assets/, and README.txt to the root of your public GitHub repository.
+- Enable Settings -> Pages -> Deploy from a branch -> main -> / (root).

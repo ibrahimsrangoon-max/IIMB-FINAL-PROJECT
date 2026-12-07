@@ -151,44 +151,49 @@ document.addEventListener("DOMContentLoaded", function () {
     const slideDots = document.querySelectorAll(".slide-dot");
 
     if (sliderImg && sliderMeta && sliderTitle && sliderDesc) {
+        let assetBase = "./assets/images/";
+        if (window.location.pathname.indexOf("/pages/") !== -1) {
+            assetBase = "../assets/images/";
+        }
+
         const featuredSlides = [
             {
-                src: "images/hero-1.jpg",
+                src: `${assetBase}hero-1.jpg`,
                 alt: "Ornate Creations turnkey interior execution showcase",
                 meta: "01 / 06 · Turnkey Interiors",
                 title: "Corporate & Executive Interior Showcase",
                 desc: "Over 25 years of discipline, precision, and consistency delivering 300+ commercial and residential spaces across 10+ Indian cities."
             },
             {
-                src: "images/project-office.jpg",
+                src: `${assetBase}project-office.jpg`,
                 alt: "Ornate Creations IT and Corporate Office workspace project",
                 meta: "02 / 06 · IT & Corporate",
                 title: "IT Offices & Institutional Workspaces",
                 desc: "Transforming workspaces for Polaris Software, Intellect Design Arena, Dun & Bradstreet, and Rane Holdings."
             },
             {
-                src: "images/project-bank.jpg",
+                src: `${assetBase}project-bank.jpg`,
                 alt: "Ornate Creations Bank interior fit-out project",
                 meta: "03 / 06 · Banking & Finance",
                 title: "ABN Amro Bank & Financial Suites",
                 desc: "Disciplined site execution, acoustic privacy, and refined customer lobbies delivered on schedule."
             },
             {
-                src: "images/project-contemporary.jpg",
+                src: `${assetBase}project-contemporary.jpg`,
                 alt: "Ornate Creations contemporary residential living room interior",
                 meta: "04 / 06 · Residential Contemporary",
                 title: "Contemporary Residential Environments",
                 desc: "Warm, balanced residential spaces designed around functional comfort and custom joinery."
             },
             {
-                src: "images/project-classic.jpg",
+                src: `${assetBase}project-classic.jpg`,
                 alt: "Ornate Creations classic style residential interior",
                 meta: "05 / 06 · Residential Classic",
                 title: "Classic Architectural Interiors",
                 desc: "Timeless wood panelling, detailed ceilings, and tailored upholstery crafted for enduring appeal."
             },
             {
-                src: "images/project-victorian.jpg",
+                src: `${assetBase}project-victorian.jpg`,
                 alt: "Ornate Creations Victorian style handcrafted furniture interior",
                 meta: "06 / 06 · Specialities",
                 title: "Handcrafted Victorian-Era Décor & Furniture",
